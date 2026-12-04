@@ -1,4 +1,4 @@
-FROM quay.io/fedora/nodejs-22:latest@sha256:d15375ad0ba83f4db38d44cbef8cf2f1a4d127d47b5ed3729ef9e6c51c32138d as builder
+FROM quay.io/fedora/nodejs-22:latest@sha256:379da7efb4c6f3b1066ac889d5feca182ba74ab0ec3962a70d0295e018e272d9 as builder
 USER 0
 ADD . .
 RUN npm install
