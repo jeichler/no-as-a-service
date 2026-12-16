@@ -3,6 +3,6 @@ USER 0
 ADD . .
 RUN npm install
 
-FROM quay.io/fedora/nodejs-22-minimal:latest@sha256:815e338440090b0243816268d26f6fd7708b1522ae790ed126b23b895679730e
+FROM quay.io/fedora/nodejs-22-minimal:latest@sha256:c983e3042641d1b65ac6ecdf3eb47a6487faa1a56c4ead4d0dab63eced1c3a3a
 COPY --from=builder $HOME $HOME
 CMD npm run -d start
